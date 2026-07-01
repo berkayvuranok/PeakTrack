@@ -1,7 +1,8 @@
 import { motion } from 'framer-motion'
+import { Dumbbell } from 'lucide-react'
 import { Outlet } from 'react-router-dom'
 
-import { Dumbbell } from 'lucide-react'
+import { RouteTransition } from '@/app/layout/route-transition'
 
 export function AuthLayout() {
   return (
@@ -33,7 +34,9 @@ export function AuthLayout() {
         </div>
 
         <div className="rounded-2xl border border-border/60 bg-card p-7 shadow-xl">
-          <Outlet />
+          <RouteTransition>
+            <Outlet />
+          </RouteTransition>
         </div>
       </motion.div>
     </div>
